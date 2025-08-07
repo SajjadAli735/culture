@@ -1,0 +1,182 @@
+<!-- gallery.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sindhi Gallery</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .gallery-img {
+        transition: transform 0.4s ease;
+      }
+      .gallery-img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      }
+      .back-to-top {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background-color: #dc3545;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 50px;
+        font-size: 18px;
+        cursor: pointer;
+        z-index: 999;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="../index.html">Sindhi Culture</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse text-center" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../about/About.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../Language/Language.html">Language</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../People/people.html">People</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../Tradition/Tradition.html"
+                >Traditions</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../Festival/Festival.html">Festivals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../contact/Contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-warning text-dark text-center py-5">
+      <div class="container">
+        <h1 class="display-5 fw-bold">Gallery</h1>
+        <p class="lead">
+          Discover the beauty of Sindhi culture through visuals
+        </p>
+      </div>
+    </header>
+
+    <!-- Intro Section -->
+    <div class="text-center mb-4">
+      <h2>Explore the Charm of Sindhi Culture</h2>
+      <p>
+        Witness the traditions, attire, food, music, and lifestyle of Sindh
+        through captivating images.
+      </p>
+    </div>
+
+    <!-- Gallery Section -->
+    <section class="container my-5 animate-fadeInUp">
+      <div class="row g-4">
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <img
+            src="../Asset/IMG/SIndhi-dress.png"
+            class="img-fluid rounded gallery-img"
+            alt="Traditional Sindhi Dress"
+          />
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <img
+            src="../Asset/IMG/Ajrak.jpeg"
+            class="img-fluid rounded gallery-img"
+            alt="Ajrak Ceremony"
+          />
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <img
+            src="../Asset/IMG/Sindhi-topi.jpeg"
+            class="img-fluid rounded gallery-img"
+            alt="Topi Celebration"
+          />
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <img
+            src="../Asset/IMG/Sindhi-folk.jpg"
+            class="img-fluid rounded gallery-img"
+            alt="Sindhi Folk Dance"
+          />
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <img
+            src="../Asset/IMG/Sindhi-music.jpg"
+            class="img-fluid rounded gallery-img"
+            alt="Sindhi Music"
+          />
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <img
+            src="../Asset/IMG/SIndhi-food.jpg"
+            class="img-fluid rounded gallery-img"
+            alt="Sindhi Food"
+          />
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <img
+            src="../Asset/IMG/Wedding.jpg"
+            class="img-fluid rounded gallery-img"
+            alt="Sindhi Wedding Tradition"
+          />
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <img
+            src="../Asset/IMG/Sindhi-craft.jpg"
+            class="img-fluid rounded gallery-img"
+            alt="Handicrafts of Sindh"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button
+      onclick="window.scrollTo({top: 0, behavior: 'smooth'});"
+      class="back-to-top"
+      title="Back to Top"
+    >
+      ↑
+    </button>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+      <p class="mb-0">
+        &copy; 2025 Sindhi Culture. All rights reserved. <br />
+        <small>Created by <strong>Sajjad Ali Abro</strong></small>
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
